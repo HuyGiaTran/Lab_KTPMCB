@@ -1,0 +1,19 @@
+{
+  "name": "lab-ktpmcb-swaglabs",
+  "version": "1.0.0",
+  "description": "COMP1307 Lab 10 - Automated Smoke Tests for Swag Labs using Playwright TypeScript & Page Object Model",
+  "private": true,
+  "scripts": {
+    "test": "npx playwright test",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:webkit": "npx playwright test --project=webkit",
+    "test:problem-user": "SAUCE_USER=problem_user npx playwright test --project=chromium",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
