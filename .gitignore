@@ -1,0 +1,14 @@
+# Java / Maven
+java/edureg-java/target/
+
+# .NET
+dotnet/*/bin/
+dotnet/*/obj/
+dotnet/*/TestResults/
+
+# OS & IDE
+.DS_Store
+.idea/
+.vscode/
+.vs/
+*.iml
