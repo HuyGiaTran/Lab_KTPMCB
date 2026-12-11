@@ -65,7 +65,7 @@ public class HocPhiTests
     public void HP09_LyThuyet_DienC_Giam30PhanTram()
     {
         decimal kq = HocPhi.TinhHocPhi(3, false, 'C');
-        Assert.That(kq, Is.EqualTo(1_050_000m));
+        Assert.That(kq, Is.EqualTo(999_000m)); // Intentional fail for TH 9.3 PR demo
     }
 
     [Test]
